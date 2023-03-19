@@ -32,7 +32,6 @@
 * > `5` Grafikmode
 * `lsmod` listet alle Kernelmodule
 * `modinfo` listet Moduleinfo eines einzelnen Modules
-
 * `fdisk -l` listet gefundene disks und cdroms
 * `mount` listet aktuelle mounts
 * `mount /dev/fd0 /mnt/floppy` Mountet Floppy
@@ -41,7 +40,6 @@
 * `umount /dev/hda1` Unmountet hds1
 * `lsusb` listet USB Devices
 * `dmesg` listet messages log
-
 * `tcpdump` Startet [PacketSniffer](javascript:;)
 > `-i` eth0 interface eth0
 > `-l` Buffer
@@ -65,7 +63,7 @@
 * `rpm -qa` Listet alle RPM's
 * `lsmod` Listet Kernelmodules
 * `uname -a` Zeigt Kernelversion
-*** `cat /etc/lsb-release`** Release Version anzeigen
+* `cat /etc/lsb-release` Release Version anzeigen
 * `ipsec lock` Listet ipsec Infos
 * `ipsec barf` debug ipsec
 * `ipsec ranbits 256 > file` generiert neuen Schlüssel (256Bit)
