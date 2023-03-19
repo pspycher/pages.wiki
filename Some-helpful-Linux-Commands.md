@@ -1,10 +1,10 @@
-\ Backslash in Commandline erlaubt auf nächster Zeile weiterschreiben
-/etc/X11/[XF86Config-4](javascript:;) [X-Windows](javascript:;) Konfigfile
-startx oder xinit startet [X-Windows](javascript:;)
-<ctrl+alt+backspace> beendet [X-Windows](javascript:;)
-<ctrl+alt+F7> zurück zu [X-Windows](javascript:;)
-<ctrl+alt+[F1-F6](javascript:;)> Virtual Console 1-6
-set Zeigt Uservariablen an
+* `\` Backslash in Commandline erlaubt auf nächster Zeile weiterschreiben
+* /etc/X11/[XF86Config-4](javascript:;) [X-Windows](javascript:;) Konfigfile
+* `startx` oder `xinit` startet [X-Windows](javascript:;)
+* `<ctrl+alt+backspace>` beendet [X-Windows](javascript:;)
+* `<ctrl+alt+F7>` zurück zu [X-Windows](javascript:;)
+* `<ctrl+alt+[F1-F6]`(javascript:;)> Virtual Console 1-6
+* `set` Zeigt Uservariablen an
 /sbin/lilo Startet [LInuxLOader](javascript:;). VORSICHT: Schreibt MBR!
 -v verbose
 -t test (wichtig um zu schauen ob alles OK.)
