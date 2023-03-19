@@ -1,5 +1,5 @@
 * `\` Backslash in Commandline erlaubt auf nächster Zeile weiterschreiben
-* /etc/X11/[XF86Config-4](javascript:;) [X-Windows](javascript:;) Konfigfile
+* `/etc/X11/[XF86Config-4](javascript:;)` [X-Windows](javascript:;) Konfigfile
 * `startx` oder `xinit` startet [X-Windows](javascript:;)
 * `<ctrl+alt+backspace>` beendet [X-Windows](javascript:;)
 * `<ctrl+alt+F7>` zurück zu [X-Windows](javascript:;)
