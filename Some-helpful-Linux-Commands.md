@@ -70,6 +70,6 @@
 * `ipsec barf` debug ipsec
 * `ipsec ranbits 256 > file` generiert neuen Schlüssel (256Bit)
 * `whereis xxx` findet Pfad der gesuchten Applikation (xxx)
-* `dig @cns2 AXFR bfh.ch | grep -e "IN\s*A" | grep -v 147.87` alle A records welche nicht auf eine 147.87ger addi zeigen
+* `dig @cns2 AXFR bfh.ch | grep -e "IN\s*A" | grep -v 147.87` alle A records welche nicht auf eine 147.87ger Addr zeigen
 * `dig @cns2 AXFR bfh.ch | grep -e "IN\s*CNAME" | grep -ve "CNAME.*bfh.ch.$"` alle CNAMEs welche nicht auf einen bfh.ch namen zeigen
 * 'recode windows-1252.. file_to_change.txt' Korrigiert End of Line CR Problem mit Windows-Linux
