@@ -3,7 +3,7 @@
 ***
 
 ## This is the Index
-[Linux Commands](https://github.com/pspycher/page.wiki.git)
-Test
+1. [Linux Commands](https://github.com/pspycher/page/wiki/Some-helpful-Linux-Commands)
+2. Test
 
 ***
